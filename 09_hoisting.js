@@ -3,8 +3,9 @@
 // is a process of moving the declaration of variable and functions are moved to the top of their scop
 
 //! Variables
-console.log("Start")
+debugger;
+console.log("Start");
 var a = 10;
 let b = 20;
 const c = 30;
-console.log("End")
+console.log("End");
