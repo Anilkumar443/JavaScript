@@ -55,3 +55,4 @@ const increment = counter();
 increment();
 increment();
 console.log("End")
+
