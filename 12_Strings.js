@@ -119,3 +119,35 @@ console.log(cake)
 let something = "I Love You I Love Me"
 console.log(something.replace("Love","Hate"))
 console.log(something.replaceAll("Love","Hate"))
+
+//! 8) includes(searchString, startIndex)
+// checks whether the given substring is present in the original string or not
+// if present it returns true else returns false.
+// -ve index are converted to zero.
+// let subject = "Core Java";
+// console.log(subject.includes("r"))
+// console.log(subject.includes("z"))
+// console.log(subject.includes("re", 3))
+// console.log(subject.includes("re", 4))
+// console.log(subject.includes("ava",6))
+
+//! 9)indexOf(searchString,startindex)
+// checks whether the given substring is present in the original string or not
+// if present it returns true else returns false.
+// -ve index are converted to zero.
+let subject = "Core Java"
+console.log(subject.indexOf("r"))
+console.log(subject.indexOf("z"))
+console.log(subject.indexOf("re", 2))
+console.log(subject.indexOf("re", 3))
+console.log(subject.indexOf("ava", -100))
+
+//! 10)Split(separator)
+// divides the string based on the separator and returns output in the form of array
+let iplTeams = "SRH RCB MI KKR"
+console.log(iplTeams.split(""))
+console.log(iplTeams.split("R"))
+
+
+
+
