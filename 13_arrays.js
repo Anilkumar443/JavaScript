@@ -29,6 +29,12 @@ console.log(breakfast[-1])
 
 //! Length
 // is a property used to determine the total number of elements present in an array
+console.log(breakfast.length)
+console.log(breakfast[breakfast.length -1])
+console.log(breakfast[breakfast.length -2])
+
+//! Mutable
+// Once created can be changed
 let subjects = ["Html", "Css", "Js"]
 console.log(subjects)
 subjects[1] = "Python"
