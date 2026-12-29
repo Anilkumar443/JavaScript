@@ -41,21 +41,63 @@
 // console.log(subjects)
 
 //! Basic Methods
-let reasonsForBeingLate = ["Bus","Lift"]
-console.log(reasonsForBeingLate)
+// let reasonsForBeingLate = ["Bus","Lift"]
+// console.log(reasonsForBeingLate)
 
-// *push() --> adds element at the end of an array
-reasonsForBeingLate.push("Traffic","Sleep")
-console.log(reasonsForBeingLate)
+// // *push() --> adds element at the end of an array
+// reasonsForBeingLate.push("Traffic","Sleep")
+// console.log(reasonsForBeingLate)
 
-// *pop() --> removes the last element of an array
-reasonsForBeingLate.pop()
-console.log(reasonsForBeingLate)
+// // *pop() --> removes the last element of an array
+// reasonsForBeingLate.pop()
+// console.log(reasonsForBeingLate)
 
-// *unshift() --> adds element at the starting of the array
-reasonsForBeingLate.unshift("Petrol","Puncture")
-console.log(reasonsForBeingLate)
+// // *unshift() --> adds element at the starting of the array
+// reasonsForBeingLate.unshift("Petrol","Puncture")
+// console.log(reasonsForBeingLate)
 
-// *shift() --> removes the first element of an array
-reasonsForBeingLate.shift()
-console.log(reasonsForBeingLate)
+// // *shift() --> removes the first element of an array
+// reasonsForBeingLate.shift()
+// console.log(reasonsForBeingLate)
+
+//! Methods
+
+//! 1)Array.isArray()
+// checks whether the given value is an array or not
+// if it is an array returns true else false
+console.log(Array.isArray("Hello"))
+console.log(Array.isArray["Hello"])
+console.log(Array.isArray({}))
+console.log(Array.isArray([]))
+
+//! 2)toString()
+// converts given array to string
+let subjects = ["html","Css","Js"]
+console.log(subjects.toString())
+console.log(typeof subjects.toString)
+
+//! 3)concat()
+// combines given array into a new array
+let java = ["pavan","Praveen","Ajit"];
+let python = ["Monty","Deva","Neeha"]
+console.log(java.concat(python))
+console.log(python.concat("Ravi sir","Pramod",java))
+
+//! 4)join(separator)
+// combine the array elements based on the separator in between
+// output will be returned in the form of dtring
+let reasonsForGettingSleep = ["Late","Boring","Ac"]
+console.log(reasonsForGettingSleep.join("-"))
+console.log(reasonsForGettingSleep.join("😴"))
+console.log(reasonsForGettingSleep.join(""))
+
+//! 5)reverse
+// reverses the array
+let softDrinks = ["Coke","Sprite","Sting"]
+console.log(softDrinks.reverse())
+
+
+
+
+
+
