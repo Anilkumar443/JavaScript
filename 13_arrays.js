@@ -91,10 +91,41 @@ console.log(reasonsForGettingSleep.join("-"))
 console.log(reasonsForGettingSleep.join("😴"))
 console.log(reasonsForGettingSleep.join(""))
 
-//! 5)reverse
+//! 5)reverse()
 // reverses the array
 let softDrinks = ["Coke","Sprite","Sting"]
 console.log(softDrinks.reverse())
+
+//! 6)includes(searchElement,startIndex)
+// checks whether the searchElement is present in the given original array or not
+// returns true if the element is present else returns false
+// supports -ve indexing
+let lunch = ["FriedRice","TigerRice","Biryani","CurdRice"]
+console.log(lunch.includes("Biryani"))
+console.log(lunch.includes("Egg"))
+console.log(lunch.includes("FriedRice"))
+console.log(lunch.includes("Biryani", 2))
+console.log(lunch.includes("Biryani" -3))
+console.log(lunch.includes("Biryani", -1))
+
+//! 7)indexOf(searchElement,searchIndex)
+// returns the index of the first occurence of the searchElement from the Original Array
+// if the element is present it returns index els returns -1
+// supports -ve indexing
+let distraction = ["Instagram","Call","Late","Girls","Call"]
+console.log(distraction.indexOf("Instagram"))
+console.log(distraction.indexOf("Call"))
+console.log(distraction.indexOf("Whatsapp"))
+console.log(distraction.indexOf("Call", 2))
+console.log(distraction.indexOf("Late", 3))
+console.log(distraction.indexOf("Late", -4))
+console.log(distraction.indexOf("Late", -2))
+
+
+
+
+
+
 
 
 
