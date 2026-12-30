@@ -127,14 +127,14 @@
 // supports -ve indexing
 // If startIndex is greater than endIndex it returns empty array
 // doesnot modify origin array
-let lastDayOfYear = ["Drinking","Sleep","Cake","Dancing","Roam"]
-console.log(lastDayOfYear.slice(1, 4))
-console.log(lastDayOfYear.slice(2, 3))
-console.log(lastDayOfYear.slice(0, 0))
-console.log(lastDayOfYear.slice(5, -3))
-console.log(lastDayOfYear.slice(-4, 3))
-console.log(lastDayOfYear.slice(4, 3))
-console.log(lastDayOfYear)
+// let lastDayOfYear = ["Drinking","Sleep","Cake","Dancing","Roam"]
+// console.log(lastDayOfYear.slice(1, 4))
+// console.log(lastDayOfYear.slice(2, 3))
+// console.log(lastDayOfYear.slice(0, 0))
+// console.log(lastDayOfYear.slice(5, -3))
+// console.log(lastDayOfYear.slice(-4, 3))
+// console.log(lastDayOfYear.slice(4, 3))
+// console.log(lastDayOfYear)
 
 //!9)splice(startIndex, deleteCount, elementsToBeAdded)
 // used to modify the elements of an array
@@ -142,22 +142,62 @@ console.log(lastDayOfYear)
 // supports -ve indexing
 // splice method returns array of deleted eleents
 // modifies original array
-let newyear = ["Gym","WakeUpEarly"]
-console.log(newyear)
+// let newyear = ["Gym","WakeUpEarly"]
+// console.log(newyear)
 
-// @add
-newyear.splice(1, 0, "EatHealthy", "StopDrinking")
-console.log(newyear)
+// // @add
+// newyear.splice(1, 0, "EatHealthy", "StopDrinking")
+// console.log(newyear)
 
-//@Update
-newyear.splice(3, 1, "WakeUpLate")
-console.log(newyear)
+// //@Update
+// newyear.splice(3, 1, "WakeUpLate")
+// console.log(newyear)
 
-//@Delete
-newyear.splice(1, 2)
-console.log(newyear)
+// //@Delete
+// newyear.splice(1, 2)
+// console.log(newyear)
 
-//@ Negative Index
-newyear.splice(-2, 1, "LearnNewSkill", "EarnMoney")
-console.log(newyear)
+// //@ Negative Index
+// newyear.splice(-2, 1, "LearnNewSkill", "EarnMoney")
+// console.log(newyear)
 
+// !Higher Order Methods
+// accept callback functions as an argument
+// they simplifying the concept of looping-
+// widely used in modern javascript and react applications
+
+//! 1)forEach(fn(element, index,array))
+// iterates upon the array elements and perform a specific operation.
+// it cannot return values if returned give undefined
+let trainers = ["Monty","Pavan","Deva"]
+trainers.forEach((element,index,array) => {
+    console.log(element+" 😂")
+    console.log(element.toUpperCase())
+    console.log(element.length)
+    console.log(element[0])
+    console.log(index)
+    console.log(array)
+})
+
+let forEachOutput = trainers.forEach((hero) => {
+    return 'Namaste ${hero}'
+})
+console.log(forEachOutput)
+
+// 2)map(fn(element, index,array))
+// iterates upon the array elements and perform a specific operation.
+// it returns an array of transformed elements 
+trainers = ["Monty","Pavan","Deva"]
+trainers.map((element,index,array) => {
+    console.log(element+" 😂")
+    console.log(element.toUpperCase())
+    console.log(element.length)
+    console.log(element[0])
+    console.log(index)
+    console.log(array)
+})
+
+let mapOutput = trainers.map((hero) => {
+    return 'Namaste ${hero}'
+})
+console.log(mapOutput)
