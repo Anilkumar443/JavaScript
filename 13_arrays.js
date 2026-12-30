@@ -65,70 +65,99 @@
 //! 1)Array.isArray()
 // checks whether the given value is an array or not
 // if it is an array returns true else false
-console.log(Array.isArray("Hello"))
-console.log(Array.isArray["Hello"])
-console.log(Array.isArray({}))
-console.log(Array.isArray([]))
+// console.log(Array.isArray("Hello"))
+// console.log(Array.isArray["Hello"])
+// console.log(Array.isArray({}))
+// console.log(Array.isArray([]))
 
-//! 2)toString()
-// converts given array to string
-let subjects = ["html","Css","Js"]
-console.log(subjects.toString())
-console.log(typeof subjects.toString)
+// //! 2)toString()
+// // converts given array to string
+// let subjects = ["html","Css","Js"]
+// console.log(subjects.toString())
+// console.log(typeof subjects.toString)
 
-//! 3)concat()
-// combines given array into a new array
-let java = ["pavan","Praveen","Ajit"];
-let python = ["Monty","Deva","Neeha"]
-console.log(java.concat(python))
-console.log(python.concat("Ravi sir","Pramod",java))
+// //! 3)concat()
+// // combines given array into a new array
+// let java = ["pavan","Praveen","Ajit"];
+// let python = ["Monty","Deva","Neeha"]
+// console.log(java.concat(python))
+// console.log(python.concat("Ravi sir","Pramod",java))
 
-//! 4)join(separator)
-// combine the array elements based on the separator in between
-// output will be returned in the form of dtring
-let reasonsForGettingSleep = ["Late","Boring","Ac"]
-console.log(reasonsForGettingSleep.join("-"))
-console.log(reasonsForGettingSleep.join("😴"))
-console.log(reasonsForGettingSleep.join(""))
+// //! 4)join(separator)
+// // combine the array elements based on the separator in between
+// // output will be returned in the form of dtring
+// let reasonsForGettingSleep = ["Late","Boring","Ac"]
+// console.log(reasonsForGettingSleep.join("-"))
+// console.log(reasonsForGettingSleep.join("😴"))
+// console.log(reasonsForGettingSleep.join(""))
 
-//! 5)reverse()
-// reverses the array
-let softDrinks = ["Coke","Sprite","Sting"]
-console.log(softDrinks.reverse())
+// //! 5)reverse()
+// // reverses the array
+// let softDrinks = ["Coke","Sprite","Sting"]
+// console.log(softDrinks.reverse())
 
-//! 6)includes(searchElement,startIndex)
-// checks whether the searchElement is present in the given original array or not
-// returns true if the element is present else returns false
+// //! 6)includes(searchElement,startIndex)
+// // checks whether the searchElement is present in the given original array or not
+// // returns true if the element is present else returns false
+// // supports -ve indexing
+// let lunch = ["FriedRice","TigerRice","Biryani","CurdRice"]
+// console.log(lunch.includes("Biryani"))
+// console.log(lunch.includes("Egg"))
+// console.log(lunch.includes("FriedRice"))
+// console.log(lunch.includes("Biryani", 2))
+// console.log(lunch.includes("Biryani" -3))
+// console.log(lunch.includes("Biryani", -1))
+
+// //! 7)indexOf(searchElement,searchIndex)
+// // returns the index of the first occurence of the searchElement from the Original Array
+// // if the element is present it returns index els returns -1
+// // supports -ve indexing
+// let distraction = ["Instagram","Call","Late","Girls","Call"]
+// console.log(distraction.indexOf("Instagram"))
+// console.log(distraction.indexOf("Call"))
+// console.log(distraction.indexOf("Whatsapp"))
+// console.log(distraction.indexOf("Call", 2))
+// console.log(distraction.indexOf("Late", 3))
+// console.log(distraction.indexOf("Late", -4))
+// console.log(distraction.indexOf("Late", -2))
+
+//! 8)slice(startIndex, endIndex)
+// extract a portion of an array and returns a new array
+// startIndex is included whereas endIndex is excluded
 // supports -ve indexing
-let lunch = ["FriedRice","TigerRice","Biryani","CurdRice"]
-console.log(lunch.includes("Biryani"))
-console.log(lunch.includes("Egg"))
-console.log(lunch.includes("FriedRice"))
-console.log(lunch.includes("Biryani", 2))
-console.log(lunch.includes("Biryani" -3))
-console.log(lunch.includes("Biryani", -1))
+// If startIndex is greater than endIndex it returns empty array
+// doesnot modify origin array
+let lastDayOfYear = ["Drinking","Sleep","Cake","Dancing","Roam"]
+console.log(lastDayOfYear.slice(1, 4))
+console.log(lastDayOfYear.slice(2, 3))
+console.log(lastDayOfYear.slice(0, 0))
+console.log(lastDayOfYear.slice(5, -3))
+console.log(lastDayOfYear.slice(-4, 3))
+console.log(lastDayOfYear.slice(4, 3))
+console.log(lastDayOfYear)
 
-//! 7)indexOf(searchElement,searchIndex)
-// returns the index of the first occurence of the searchElement from the Original Array
-// if the element is present it returns index els returns -1
+//!9)splice(startIndex, deleteCount, elementsToBeAdded)
+// used to modify the elements of an array
+// in  single words this method helps to add update, delete the elements of an array
 // supports -ve indexing
-let distraction = ["Instagram","Call","Late","Girls","Call"]
-console.log(distraction.indexOf("Instagram"))
-console.log(distraction.indexOf("Call"))
-console.log(distraction.indexOf("Whatsapp"))
-console.log(distraction.indexOf("Call", 2))
-console.log(distraction.indexOf("Late", 3))
-console.log(distraction.indexOf("Late", -4))
-console.log(distraction.indexOf("Late", -2))
+// splice method returns array of deleted eleents
+// modifies original array
+let newyear = ["Gym","WakeUpEarly"]
+console.log(newyear)
 
+// @add
+newyear.splice(1, 0, "EatHealthy", "StopDrinking")
+console.log(newyear)
 
+//@Update
+newyear.splice(3, 1, "WakeUpLate")
+console.log(newyear)
 
+//@Delete
+newyear.splice(1, 2)
+console.log(newyear)
 
-
-
-
-
-
-
-
+//@ Negative Index
+newyear.splice(-2, 1, "LearnNewSkill", "EarnMoney")
+console.log(newyear)
 
