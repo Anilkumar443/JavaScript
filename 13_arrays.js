@@ -205,40 +205,52 @@
 // !3)filter(fn(element,index,array))
 // returns all the elements of n array that satisfy the condition
 // if none of the elements satisfy the condition it returns empty array
-let marks = [15, 55, 35, 95, 65]
-let filteredMarks = marks.filter((value) => {
-    return value = 50
-})
-console.log(filteredMarks)
+// let marks = [15, 55, 35, 95, 65]
+// let filteredMarks = marks.filter((value) => {
+//     return value = 50
+// })
+// console.log(filteredMarks)
 
 //!4)find(fn(element,index,array))
 // returns first element that satisfy the condition
 // if none of the elements satisfy the condition it returns undefined
 
-let findMarks = marks.find((value) => {
-    return value = 60
-})
-console.log(findMarks)
+// let findMarks = marks.find((value) => {
+//     return value = 60
+// })
+// console.log(findMarks)
 
-//!5)some(fn(element,index,array))
-// returns true if atleast one of the array element satisfy the condition
-// if none of the elements satisfy te condition it return false
-let someOutput = marks.some((value) => {
-    return value > 50
-})
-console.log(someOutput)
+// //!5)some(fn(element,index,array))
+// // returns true if atleast one of the array element satisfy the condition
+// // if none of the elements satisfy te condition it return false
+// let someOutput = marks.some((value) => {
+//     return value > 50
+// })
+// console.log(someOutput)
 
-// !6)every(fn(element,index,array))
-// returns true if all of the array element satisfy the condition else false
-let everyOutput = marks.every((value) => {
-    return value > 50
-})
-console.log(everyOutput)
+// // !6)every(fn(element,index,array))
+// // returns true if all of the array element satisfy the condition else false
+// let everyOutput = marks.every((value) => {
+//     return value > 50
+// })
+// console.log(everyOutput)
 
-// !7)reduce(fn(accumulator,element,index,array),initial value)
-// transforms entire array into a single value
-let numbers = [1, 2, 3, 4, 5]
-let output = numbers.reduce((sum,element,index,array) => {
-    return sum+=element
-},0)
-console.log(output)
+// // !7)reduce(fn(accumulator,element,index,array),initial value)
+// // transforms entire array into a single value
+// let numbers = [1, 2, 3, 4, 5]
+// let output = numbers.reduce((sum,element,index,array) => {
+//     return sum+=element
+// },0)
+// console.log(output)
+
+//!8)sort(compareFn)
+// arranges the array elements in ascending order
+// Note:
+//  a - b => Ascending Order
+// b - a => Descending Order
+//  ---> If compareFunction returns a negative value, 'a' comes before 'b'
+//  ---> If compareFunction returns a positive value, 'b' comes before 'a'
+//  ---> If compareFunction returns 0, positions remain unchanged
+let marks = [15, 55, 35, 100, 65]
+console.log(marks.sort((a, b) => a - b));
+console.log(marks.sort((a, b) =>  b- a));
